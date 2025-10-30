@@ -1,0 +1,50 @@
+issue,severity,total_mentions,example_quotes
+Forced Trial & Unclear Subscription Model,Critical,4,"[""Bogus, 3 day trial, didn't even use it for an hour before I made up my mind that this was useless!"", 'You can only get a trial if you agree to pay after 7 days, instead of offering in-app purchases like other good apps do to proactively remind you of the purchase.', 'not free']"
+Limited Photo Discovery/Visibility (Not all photos shown),Critical,4,"[""The main advantage of this was in a single gallery I can organise every photos i need. I have to organise only the camera folder and it is again grouped into months. for each month I have to organise again if that's the case I have many other better gallery apps and a pc which work flawless whats the use of this app then.. give a feature to see all photos from all folders in a single go.. otherwise this app is of no use"", ""there's 300 multiples of pictures in my gallery but this says there are 3."", 'It did not pull in all my photos.']"
+Paid App / Paywall Limitations,High,4,"['horrible asks you for money after you download it', ""doesn't let you go through more then todays photos without a payed subscription"", 'not free']"
+Poor UX/UI - Display & Navigation,Medium,4,"['Use instructions are very poor. I can usually figure out how an application works, but not this one.', 'The main advantage of this was in a single gallery I can organise every photos i need. I have to organise only the camera folder and it is again grouped into months. for each month I have to organise again', 'I need to slide for action']"
+Poor/Unresponsive Customer Support,High,3,"['(no updates from slidebox appear) pls fix it', ""'Contact us' give a wonky email that you have to edit in order for it to send. FAQ's are useless."", 'I tried to reach the developers, they didn’t reply at all.']"
+Paywall for Core/Basic Functionality,Critical,3,"['paywalling basic sorting filters is obscene and makes the ""free"" app useless', ""you can't sort photos older than a year without paying for a subscription."", 'in order to access any month before 2025,you have to get premium.']"
+"Deletion functionality is broken; photos are not actually removed from the device, leading to storage not being freed up.",Critical,3,"['no photos were deleted', 'when i got done deleting everything i checked my camera role and it didnt actually delete anything.', ""doesn't seem to actually delete the photos from my phone thus not actually helping storage at all.""]"
+Albums or photo sorting functionality is unreliable; albums frequently don't show or don't work in specific folders.,High,3,"[""every time some ot other albums doesn't show."", ""it doesn't even work in most of the albums."", ""won't show the album things to sort photos in download""]"
+Video Audio Persistence/Overlap,High,2,"['The only thing I think is needs to be fixed is that when I turned video on and decided to go to the next photos/videos, I can still hear the sound from the previous video, even though I already sorted it out.', ""the sound continues playing after trashing/saving a video and then overlaps with the next videos. It doesn't stop until I exit the app, and then it's worse when I retry""]"
+Difficulty Cancelling Subscription,Critical,2,"['I contacted Google, and they said this was not an accident and refused to issue a refund.', ""'manage subscription' with no option to cancel when they make you sign up before you even use the app!""]"
+Lack of Cloud Photo Integration,High,2,"['Only organises locally stored photos as far as I can see. We store photos in the cloud these days!', 'it works great but not for Google photos:((']"
+Unsorted or disorganized deleted photos in recovery/trash,High,2,"[""the order in trash isn't the same you stole so it is also hard( takes a hot minute) to find what you've accidentally deleted."", ""photos there are mess. they are not sorted by date or deletion order, it's not possible to identify the photo you want to recover!""]"
+Deletion/Organization Does Not Sync to Device Storage,Critical,2,"[""Just organized all my media only to find it only works in app. Could've cleaned my phone's photo storage without downloading this frustrating app!"", 'I just deleted so many pictures through the app and then I checked my gallery to see if they deleted and they did not! What a waste of time.']"
+Deletion Process Failure or Progress Loss,Critical,2,"['I swiped 800 photos in 1500 for deletion and somehow it got cancelled and my time has wasted.', 'did not delete a single photo after an hour of deleting']"
+Android vs. iOS Feature/Experience Discrepancy,Medium,1,"[""Not same as on ios :( I have both iphone and Samsung and I hate it on android it's totally different :(""]"
+Gallery Sync Issues on Android,High,1,['i adore this app but its no more sync with my android poco f7 gallery sadly']
+Failure to Perform Advertised Functions (Delete/Find Files),Critical,1,"[""Does not do what is advertised, doesn't delete photos or fine all your files.""]"
+App Crashes/Freezing,Critical,1,['Freezes up and shuts down mid action.']
+Disorganized UI/Desire for Minimalism,Low,1,['Works but is too disorganized. I wish it can be more minimalist']
+Loss of photo selection for deletion,Critical,1,"['llevaba como 19,000 fotos seleccionadas para borrar y al momento de querer borrarlas se quitó toda la selección']"
+UI design makes accidental photo deletion easy,Medium,1,['easier to accidentally trash media']
+App performance is laggy,Medium,1,['pretty laggy']
+Repeated billing despite subscription cancellation,Critical,1,['repeatedly charges me for a subscription even though I canceled it over a month ago.']
+UI element (delete button) obscured by Android navigation bar,High,1,"['The delete photos button is under the Android home button, makes the app unusable unless its in split mode.']"
+Lack of advanced automation for photo organization,Medium,1,['I was hoping for something smarter to save time and streamline the process through automation.']
+Platform/File Type Specific Limitations,Medium,1,"[""Doesn't work well on Chromebook, because there's no native support for heic and raw files.""]"
+Perceived Abandonment/Lack of Updates,Low,1,"[""I'm not sure if it's an abandoned project but unless you take too many photos it's not useful anymore.""]"
+App Instability / Crashing,Critical,1,['other crashing']
+UI Obscures Photo Content,High,1,['you get 50% of photo size because the UI takes a lot of space.']
+Deleted Photos Disappear Immediately,High,1,"['Don\'t make deleted photos disappear from the sequence. Upon swipe up, just draw e.g. a thrash bin icon on the photo and let people swipe there and back to find one they want to keep. Then let them swipe up to ""un-thrash"".']"
+Lack of Confirmation Prompts for Critical Actions,High,1,['consider asking are you sure or save and continue later type options.']
+Workarounds for Sorting Break Other Apps,High,1,['renaming folders is the only work around which can screw up other apps that used those folders to make content.']
+Video Playback Audio Bug,High,1,['when I play a vid and I close it the sound still play In the background']
+Lack of Google Photos Integration,Medium,1,['I would like it more if it read the Google Photos App']
+Limited/Fixed Sorting Order,Medium,1,"[""Shows all files in a fixed alqibetical order if your bulk sorting into multiple files recommended manually rename files with a X or symbol to group the folders you're processing next to eachother.""]"
+No Intuitive Folder Organization Features,Medium,1,['Would have loved a directional swipe/radial wheel of favorite folders but sadly renaming folders is the only work around']
+Lack of 'Save and Continue Later' for Large Operations,Medium,1,['consider asking are you sure or save and continue later type options.']
+Lack of 'Delete by Month' Option,Medium,1,['5th star would have been if app included a way to delete by month.']
+Ambiguity Regarding Costs/Pricing Model,Low,1,"[""It may cost money. I haven't used this app in a while so I am not quite sure.""]"
+Inconsistent Zoom Interaction,Low,1,['Tap to zoom in but why not tap again to out?']
+"App crashes, particularly during long operations like deleting photos.",Critical,1,['App crashed after spending 3 hours deleting photos']
+Photo dates are incorrect or 'messed up'.,High,1,['all the dates are messed up']
+Videos are not supported or do not work within the app for organization.,High,1,"[""it doesn't work with videos either.""]"
+"Discrepancy between advertised functionality (showing all photos for review) and actual app behavior (limited to albums, which may not even work).",High,1,['ads say that it takes all your photos for you to go thru but it just shows you them by the albums']
+Photos are sorted by storage location (SD card or internal storage) rather than logical criteria like chronological order.,Medium,1,"[""the months are sorted by sd card or internal storage so that's annoying too.""]"
+User experience issue: difficult to navigate or pick between a large number of photo albums.,Medium,1,['Only critique would be to make the album layout easier to pick between if you have a lot of photo albums.']
+"Perceived poor value for money, possibly related to premium features or subscription cost.",Medium,1,['Talep ettiği paraya değecek bir uygulama değil']
+Frequent and intrusive requests for app ratings.,Low,1,"[""I wish it didn't ask for ratings all the time though""]"
+"Missing feature: inability to display photo metadata (e.g., RAW or JPG format).",Low,1,"[""The one thing I can't seem to find that would truly make this a perfect app mobile photo sorting is to have an option to display metadata such as RAW or JPG.""]"
